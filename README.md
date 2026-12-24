@@ -1,4 +1,9 @@
 # TransactIQ — Customer Transaction Prediction
+## 🚀 Live Application
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://transactiq-customer-prediction.streamlit.app/)
+
+[Launch TransactIQ](https://transactiq-customer-prediction.streamlit.app/)
 
 **PRCP-1003 · Data Science Capstone | Vijayaraja S**
 
